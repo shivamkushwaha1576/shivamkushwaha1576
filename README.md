@@ -1,41 +1,147 @@
-<h1 align="center">Hi 👋, I'm Shivam Kushwaha</h1>
-<h3 align="center">A passionate Computer Science Engineering student and aspiring Full Stack Developer from India</h3>
+<!--
+  GitHub Profile README
+  Repository: https://github.com/shivamkushwaha1576/shivamkushwaha1576
+  Replace or add project links in the Featured Projects section as your repositories evolve.
+-->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shivamkushwaha1576&label=Profile%20views&color=0e75b6&style=flat" alt="shivamkushwaha1576" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shivamkushwaha1576" alt="shivamkushwaha1576" /></a> </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Shivam%20Kushwaha&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=16" width="100%" alt="Shivam Kushwaha profile banner" />
 
-- 🔭 I’m currently working on [SENTRA AI (Video Intelligence & Incident Management System)](https://github.com/shivamkushwaha1576/sentra-ai)
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Full+Stack+%26+AI+Developer;Building+useful+things+with+code;Always+learning%2C+always+building" alt="Typing introduction" />
+  </a>
 
-- 🌱 I’m currently learning **Python, Java, React.js, FastAPI, AI/ML, Generative AI, AWS, Docker and Kubernetes**
+  <p>
+    <a href="https://github.com/shivamkushwaha1576">
+      <img src="https://komarev.com/ghpvc/?username=shivamkushwaha1576&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+    </a>
+    <img src="https://img.shields.io/github/followers/shivamkushwaha1576?label=Followers&style=flat&color=blue" alt="GitHub followers" />
+    <img src="https://img.shields.io/badge/Open%20to-Collaboration-22c55e?style=flat" alt="Open to collaboration" />
+  </p>
 
-- 👯 I’m looking to collaborate on **AI/ML Projects, Full Stack Development & Open Source**
+</div>
 
-- 🤝 I’m looking for help with **Advanced AI Integration, Cloud Deployment and System Design**
+---
 
-- 💬 Ask me about **Python, Flask, Django, Machine Learning, Cybersecurity & Computer Networking**
+## 👋 About Me
 
-- 📫 How to reach me **shivamkushwaha1576@gmail.com**
+- 🎓 Computer Science & Engineering student from **India**.
+- 💻 Interested in **Full Stack Development, Artificial Intelligence, Generative AI, and Cybersecurity**.
+- 🔭 Currently building **[SENTRA AI](https://github.com/shivamkushwaha1576/sentra-ai)** — a video intelligence and incident management system.
+- 🌱 Learning and exploring **Python, Java, React, FastAPI, AI/ML, AWS, Docker, and Kubernetes**.
+- 🤝 Open to collaborating on **AI/ML, full-stack, and open-source projects**.
+- 💬 Ask me about **Python, Flask, Django, web development, machine learning, and computer networking**.
+- 📫 Reach me at **[shivamkushwaha1576@gmail.com](mailto:shivamkushwaha1576@gmail.com)**.
 
-- ⚡ Fun fact **I love exploring new AI tools and turning creative ideas into real-world projects!**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shivam-kushwaha-b186672a6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shivam-kushwaha-b186672a6" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100081666789738" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100081666789738" height="30" width="40" /></a>
-<a href="https://instagram.com/shivam_tech.55" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shivam_tech.55" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/shivamxai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="shivamxai" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/5ku5ej6rm9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="5ku5ej6rm9" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@shivamkushwaha1576" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@shivamkushwaha1576" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/shivamkush91hw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="shivamkush91hw" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/2y2D7Br3A" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/2y2D7Br3A" height="30" width="40" /></a>
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,tailwind,flask,django,fastapi&perline=10" alt="Programming languages and web technologies" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,docker,kubernetes,aws,gcp,linux&perline=10" alt="Databases, tools, and cloud technologies" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shivamkushwaha1576&show_icons=true&locale=en&layout=compact" alt="shivamkushwaha1576" /></p>
+## 🚀 Featured Project
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shivamkushwaha1576&show_icons=true&locale=en" alt="shivamkushwaha1576" /></p>
+<table>
+  <tr>
+    <td width="100%">
+      <h3><a href="https://github.com/shivamkushwaha1576/sentra-ai">SENTRA AI</a></h3>
+      <p><b>Video Intelligence & Incident Management System</b></p>
+      <p>A project focused on applying AI to video intelligence and incident-management workflows.</p>
+      <p>
+        <a href="https://github.com/shivamkushwaha1576/sentra-ai">
+          <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View SENTRA AI repository" />
+        </a>
+        <a href="https://github.com/shivamkushwaha1576?tab=repositories">
+          <img src="https://img.shields.io/badge/More%20Projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore more repositories" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shivamkushwaha1576&" alt="shivamkushwaha1576" /></p>
+> Want to feature more projects? Add another table cell with the repository URL, a short verified description, and the technologies actually used.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=shivamkushwaha1576&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+  <br />
+
+  <img src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+  <br />
+
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshivamkushwaha1576&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2563EB" alt="Public repository count" />
+  <a href="https://github.com/shivamkushwaha1576?tab=repositories">
+    <img src="https://img.shields.io/badge/Stars%20Received-See%20GitHub%20Stats-EAB308?style=for-the-badge&logo=github" alt="Stars received, shown in GitHub stats" />
+  </a>
+
+</div>
+
+---
+
+## 🗓️ Contribution Activity
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/shivamkushwaha1576/shivamkushwaha1576/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" />
+
+  <p><i>The contribution snake is generated daily by the GitHub Actions workflow included with this README.</i></p>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivam-kushwaha-b186672a6">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/shivam_tech.55">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/c/shivamxai">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=100081666789738">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.leetcode.com/5ku5ej6rm9">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerearth.com/@shivamkushwaha1576">
+    <img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth" />
+  </a>
+  <a href="https://auth.geeksforgeeks.org/user/shivamkush91hw">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  </a>
+  <a href="https://discord.gg/2y2D7Br3A">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord community" />
+  </a>
+  <a href="mailto:shivamkushwaha1576@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+  ### 💡 “Turning ideas into reality, one line of code at a time.”
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" alt="Footer banner" />
+
+</div>
