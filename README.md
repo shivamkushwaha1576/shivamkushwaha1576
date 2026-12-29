@@ -20,15 +20,23 @@
  
 <a href="mailto:shivamkushwaha1576@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
-👋 About Me
-I'm Shivam Kushwaha, a Computer Science & Engineering student from India who enjoys building useful software and exploring the world of AI.
 
-I believe in learning by building — experimenting with ideas, solving problems, and continuously improving as a developer.
-<div align="center">
-Currently building: SENTRA AI   ·   Interested in: Full-Stack Development and AI
-</div>
-🛠️ Languages, Frameworks & Tools
-<div align="center">Programming Languages
+<h2 align="left">👋 About Me</h2><p align="left">
+  I'm <strong>Shivam Kushwaha</strong>, a Computer Science &amp; Engineering student from India who enjoys building useful software and exploring the world of AI.
+</p><p align="left">
+  I believe in learning by building — experimenting with ideas, solving problems, and continuously improving as a developer.
+</p><table>
+  <tr>
+    <td><strong>🔭 Currently building</strong></td>
+    <td>SENTRA AI</td>
+  </tr>
+  <tr>
+    <td><strong>💡 Interested in</strong></td>
+    <td>Full-Stack Development · Artificial Intelligence</td>
+  </tr>
+</table>
+
+<h2 align="left">🛠️ Languages, Frameworks &amp; Tools</h2><div align="center">Programming Languages
 <br/>
 <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css&theme=dark" alt="Python, Java, JavaScript, C, C++, HTML and CSS" />
 
@@ -87,19 +95,24 @@ Focus: JavaScript · Frontend
 <br/>
 <a href="https://github.com/shivamkushwaha1576?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
 </div>
-📊 GitHub Analytics
-<div align="center"><a href="https://github.com/shivamkushwaha1576">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shivamkushwaha1576&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4" alt="GitHub statistics" />
-</a>
-&nbsp;
-<a href="https://github.com/shivamkushwaha1576?tab=repositories">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=5EEAD4" alt="Most used programming languages" />
-</a>
 
+<h2 align="left">📊 GitHub Analytics</h2><div align="center"><table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivamkushwaha1576&amp;theme=github_dark" width="100%" alt="GitHub profile statistics card" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivamkushwaha1576&amp;theme=github_dark" width="100%" alt="Most used languages by commits" />
+    </td>
+  </tr>
+</table>
+<a href="https://github.com/shivamkushwaha1576">
+  <img src="https://streak-stats.demolab.com?user=shivamkushwaha1576&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1220&amp;ring=2DD4BF&amp;fire=F59E0B&amp;currStreakLabel=5EEAD4" width="72%" alt="GitHub contribution streak" />
+</a><p>
+  <sub>If a stats card is temporarily unavailable, open the <a href="https://github.com/shivamkushwaha1576">GitHub profile</a> to see the live repository and contribution data.</sub>
+</p></div>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true&background=0B1220&ring=2DD4BF&fire=F59E0B&currStreakLabel=5EEAD4" alt="GitHub contribution streak" /></div>
-📈 Contribution Activity
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkushwaha1576&bg_color=0B1220&color=5EEAD4&line=0F766E&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+<h2 align="left">📈 Contribution Activity</h2><div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkushwaha1576&bg_color=0B1220&color=5EEAD4&line=0F766E&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 
 
 🐍 Contribution Snake
