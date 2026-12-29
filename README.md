@@ -15,25 +15,29 @@ Portfolio ·
 LinkedIn ·
 Email ·
 YouTube
-</div>whoami
-<img align="right" width="34%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=donut-vertical&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most used languages" />Hey! I'm Shivam Kushwaha, a Computer Science & Engineering student from India who enjoys building practical software and exploring the possibilities of AI.
-- 🔭 Currently building: SENTRA AI — Video Intelligence & Incident Management System.
+</div>👨‍💻 About Me
+<div align="center">
+  <p>
+    I'm <b>Shivam Kushwaha</b>, a Computer Science & Engineering student from India.
+    I enjoy building practical software and exploring how AI can solve real-world problems.
+  </p>
+</div>- 🔭 Currently building: SENTRA AI — Video Intelligence & Incident Management System.
 - 🧠 Exploring: Generative AI, AI/ML, intelligent automation and backend engineering.
-- 🛠️ Building with: Python, JavaScript, React, FastAPI and Flask.
+- 🛠️ Working with: Python, JavaScript, React, FastAPI and Flask.
 - ☁️ Learning: AWS, Docker, Kubernetes and scalable application design.
 - 🤝 Open to: Meaningful collaborations, open-source contributions and developer communities.
 - 💬 Ask me about: Python, web development, Flask, machine learning and computer networking.
 - 📩 Contact: shivamkushwaha1576@gmail.com
-<br clear="right"/>⚡ Tech Arsenal
-<p align="center"><b>Languages</b></p>
+⚡ Tech Arsenal
+<p align="center"><b>Programming Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css&theme=dark" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css&theme=dark" alt="Python, Java, JavaScript, C, C++, HTML and CSS" />
 </p><p align="center"><b>Frontend & Backend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flask,django,fastapi,nodejs,express&theme=dark" alt="Frontend and backend technologies" />
-</p><p align="center"><b>Data, Cloud & Developer Tools</b></p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flask,django,fastapi,nodejs,express&theme=dark" alt="React, Vite, Tailwind, Flask, Django, FastAPI, Node.js and Express" />
+</p><p align="center"><b>Databases, Cloud & Developer Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,docker,kubernetes,aws,gcp,linux,vscode&theme=dark" alt="Databases, cloud and developer tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,docker,kubernetes,aws,gcp,linux,vscode&theme=dark" alt="MySQL, SQLite, MongoDB, Git, GitHub, Docker, Kubernetes, AWS, Google Cloud, Linux and VS Code" />
 </p>🚀 Featured Work
 <table>
 <tr>
@@ -54,10 +58,10 @@ YouTube
 
 📈 GitHub Command Center
 <div align="center"><a href="https://github.com/shivamkushwaha1576">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=shivamkushwaha1576&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub overview statistics" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivamkushwaha1576&theme=github_dark" alt="GitHub statistics card" />
 </a>
 <a href="https://github.com/shivamkushwaha1576?tab=repositories">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivamkushwaha1576&theme=github_dark" alt="Most used languages card" />
 </a>
 <img width="72%" src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="Contribution streak — current and longest streak" />
 <a href="https://github.com/ryo-ma/github-profile-trophy">
