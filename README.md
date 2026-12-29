@@ -1,79 +1,144 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080D1A,45:123B5D,100:0D9488&text=SHIVAM%20KUSHWAHA&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descAlignY=60" alt="Shivam Kushwaha — Software Developer and AI Enthusiast" /><a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=5EEAD4&center=true&vCenter=true&width=700&lines=Computer+Science+%26+Engineering+Student;Building+Web+Apps+%26+AI-powered+Solutions;Exploring+Generative+AI+%26+Cloud+Technologies;Learn.+Build.+Improve.+Repeat." alt="Animated developer introduction" />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,45:123B5D,100:0F766E&text=SHIVAM%20KUSHWAHA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descAlignY=60" width="100%" alt="Shivam Kushwaha — Full-Stack Developer and AI Enthusiast" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Computer+Science+%26+Engineering+Student;Building+Practical+Web+%26+AI+Solutions;Exploring+Generative+AI+%7C+Cloud+%7C+Automation;Learn.+Build.+Improve.+Repeat." alt="Animated introduction" />
 </a>
-<a href="https://github.com/shivamkushwaha1576"><img src="https://img.shields.io/github/followers/shivamkushwaha1576?label=FOLLOWERS&style=for-the-badge&logo=github&color=0D9488" alt="GitHub followers" /></a>
+
+
+<a href="https://github.com/shivamkushwaha1576"><img src="https://img.shields.io/github/followers/shivamkushwaha1576?label=FOLLOWERS&style=for-the-badge&logo=github&color=0F766E" alt="GitHub followers" /></a>
+ 
 <a href="https://github.com/shivamkushwaha1576?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-2563EB?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+ 
 <img src="https://komarev.com/ghpvc/?username=shivamkushwaha1576&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
 
 
 
-<a href="https://www.linkedin.com/in/shivam-kushwaha-b186672a6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/shivam_tech.55"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.youtube.com/c/shivamxai"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="mailto:shivamkushwaha1576@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/shivam-kushwaha-b186672a6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+ 
+<a href="https://www.instagram.com/shivam_tech.55"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+ 
+<a href="https://www.youtube.com/c/shivamxai"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+ 
+<a href="mailto:shivamkushwaha1576@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
-👋 Hey, I'm Shivam!
-I'm a Computer Science & Engineering student who enjoys building practical software and exploring how AI can solve real-world problems.
+👋 About Me
 <table>
 <tr>
-<td width="50%" valign="top">- 🔭 Building: Web applications and AI-powered solutions
-- 🧠 Exploring: Generative AI, ML and intelligent automation
-- ⚙️ Working with: Python, JavaScript, React, FastAPI and Flask
+<td width="58%" valign="top">Hey, I'm Shivam!
+I'm a Computer Science & Engineering student from India interested in building practical software and exploring how Artificial Intelligence can solve real-world problems.
+
+I enjoy learning by building projects, experimenting with technologies, and turning ideas into useful digital experiences.
 </td>
-<td width="50%" valign="top">- ☁️ Learning: AWS, Docker, Kubernetes and cloud fundamentals
-- 🤝 Interested in: Open-source and meaningful collaborations
-- 📫 Contact: shivamkushwaha1576@gmail.com
+<td width="42%" valign="top">🎯 Current Focus
+- 🔭 Building SENTRA AI
+- 🧠 Exploring Generative AI and AI/ML
+- 🌐 Developing full-stack applications
+- ⚙️ Learning backend architecture and APIs
+- ☁️ Exploring AWS, Docker and Kubernetes
+- 🤝 Open to collaboration and open source
 </td>
 </tr>
-</table>🧩 Tech Stack
-<div align="center">Languages
+</table>
+🛠️ Languages, Frameworks & Tools
+<div align="center">Programming Languages
+<br/>
 <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css&theme=dark" alt="Python, Java, JavaScript, C, C++, HTML and CSS" />
+
+
 Frontend & Backend
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,flask,fastapi,nodejs&theme=dark" alt="React, Vite, Tailwind CSS, Flask, FastAPI and Node.js" />
-Databases, Cloud & Tools
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,docker,kubernetes,aws,gcp,linux,vscode&theme=dark" alt="MySQL, SQLite, MongoDB, Git, GitHub, Docker, Kubernetes, AWS, Google Cloud, Linux and VS Code" /></div>🚀 Selected Projects
+<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,flask,django,fastapi,nodejs&theme=dark" alt="React, Vite, Tailwind CSS, Flask, Django, FastAPI and Node.js" />
+
+
+Databases, Cloud & Developer Tools
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,git,github,docker,kubernetes,aws,gcp,linux,vscode&theme=dark" alt="MySQL, SQLite, MongoDB, Git, GitHub, Docker, Kubernetes, AWS, Google Cloud, Linux and VS Code" /></div>
+🚀 Featured Projects
 <table>
 <tr>
-<td width="50%" valign="top">🌱 Krishi Mitra
-An agriculture-focused web project designed to bring useful digital tools to the farming ecosystem.
+<td width="50%" valign="top">🤖 SENTRA AI
+Video Intelligence & Incident Management System
 
-HTML · Web Development
+An AI-focused project exploring video intelligence and incident-management workflows.
+
+Focus: AI · Video Intelligence
+
+<a href="https://github.com/shivamkushwaha1576/sentra-ai">↗ View Repository</a>
 </td>
+<td width="50%" valign="top">🌾 Krishi Mitra
+Smart Agriculture Portal
+
+An agriculture-focused platform concept with AI-assisted features and digital tools for farming workflows.
+
+Focus: AI · Web Development
+
+<a href="https://github.com/shivamkushwaha1576/Krishi-Mitra-Project">↗ View Repository</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">🛡️ Intrusion Detection System
+Network Security Project
+
 A Python-based project focused on network intrusion detection and cybersecurity concepts.
 
-Python · Cybersecurity
+Focus: Python · Cybersecurity
+
+<a href="https://github.com/shivamkushwaha1576/IDS-Project">↗ View Repository</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">🎨 Kiro Color Palette Generator
-A JavaScript project for creating and exploring color palette ideas.
+Creative Frontend Utility
 
-JavaScript · Frontend
-</td>
-<td width="50%" valign="top">🤖 Event Assistant
-An event-related project. Visit the repository to explore its current features and implementation.
+A JavaScript project for generating and exploring color palette ideas.
 
-JavaScript
+Focus: JavaScript · Frontend
+
+<a href="https://github.com/shivamkushwaha1576/kiro-color-palette-generator">↗ View Repository</a>
 </td>
 </tr>
 </table><div align="center">
-<a href="https://github.com/shivamkushwaha1576?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="View all projects" /></a>
-</div>📊 GitHub Overview
-<div align="center"><a href="https://github.com/shivamkushwaha1576?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-Explore-2563EB?style=for-the-badge&logo=github" alt="Explore public repositories" /></a>
-<a href="https://github.com/shivamkushwaha1576?tab=stars"><img src="https://img.shields.io/github/stars/shivamkushwaha1576?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=EAB308&label=Stars" alt="Stars received on repositories" /></a>
-<a href="https://github.com/shivamkushwaha1576"><img src="https://img.shields.io/github/followers/shivamkushwaha1576?style=for-the-badge&logo=github&color=0D9488&label=Followers" alt="GitHub followers" /></a>
+<br/>
+<a href="https://github.com/shivamkushwaha1576?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
+</div>
+📊 GitHub Analytics
+<div align="center"><a href="https://github.com/shivamkushwaha1576">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=shivamkushwaha1576&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=5EEAD4&icon_color=5EEAD4" alt="GitHub statistics" />
+</a>
+&nbsp;
+<a href="https://github.com/shivamkushwaha1576?tab=repositories">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=5EEAD4" alt="Most used programming languages" />
+</a>
+
+
+<img width="70%" src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true&background=0B1220&ring=2DD4BF&fire=F59E0B&currStreakLabel=5EEAD4" alt="GitHub contribution streak" /></div>
+📈 Contribution Activity
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkushwaha1576&bg_color=0B1220&color=5EEAD4&line=0F766E&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+
+
+🐍 Contribution Snake
+<img src="https://raw.githubusercontent.com/shivamkushwaha1576/shivamkushwaha1576/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" /></div>
+🌐 Find Me Online
+<div align="center"><a href="https://www.linkedin.com/in/shivam-kushwaha-b186672a6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+ 
+<a href="https://www.instagram.com/shivam_tech.55"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" /></a>
+ 
+<a href="https://www.youtube.com/c/shivamxai"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube" alt="YouTube" /></a>
+ 
+<a href="https://www.facebook.com/profile.php?id=100081666789738"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook" alt="Facebook" /></a>
+ 
+<a href="https://discord.gg/2y2D7Br3A"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 
 
-<img width="68%" src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true&background=0B1220&ring=2DD4BF&fire=F59E0B&currStreakLabel=5EEAD4" alt="GitHub contribution streak" /></div>📈 Contribution Activity
-<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkushwaha1576&bg_color=0B1220&color=5EEAD4&line=0D9488&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="GitHub contribution activity graph" /><img width="100%" src="https://raw.githubusercontent.com/shivamkushwaha1576/shivamkushwaha1576/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" /></div>
-<div align="center">🤝 Let's Connect
-Have an interesting idea or collaboration in mind? Let's build something useful.
+<a href="https://leetcode.com/5ku5ej6rm9"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+ 
+<a href="https://www.hackerearth.com/@shivamkushwaha1576"><img src="https://img.shields.io/badge/HackerEarth-Profile-2C3454?style=for-the-badge&logo=hackerearth" alt="HackerEarth" /></a>
+ 
+<a href="https://auth.geeksforgeeks.org/user/shivamkush91hw"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" /></a>
 
-<a href="mailto:shivamkushwaha1576@gmail.com">📩 Get in touch</a>
+
+
+<a href="mailto:shivamkushwaha1576@gmail.com"><img src="https://img.shields.io/badge/Let's_Build_Something_Together-Contact_Me-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 
 
 
 “Build with curiosity. Ship with purpose. Keep growing.”
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D9488,55:123B5D,100:080D1A" alt="Decorative footer" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0F766E,55:123B5D,100:07111F" width="100%" alt="Decorative footer" /></div>
