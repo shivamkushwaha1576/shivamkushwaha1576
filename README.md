@@ -54,14 +54,14 @@ YouTube
 
 📈 GitHub Command Center
 <div align="center"><a href="https://github.com/shivamkushwaha1576">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shivamkushwaha1576&show_icons=true&count_private=true&include_all_commits=true&rank_icon=percentile&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="GitHub overview statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=shivamkushwaha1576&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub overview statistics" />
 </a>
 <a href="https://github.com/shivamkushwaha1576?tab=repositories">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=1800" alt="Top programming languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shivamkushwaha1576&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top programming languages" />
 </a>
 <img width="72%" src="https://streak-stats.demolab.com?user=shivamkushwaha1576&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="Contribution streak — current and longest streak" />
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=shivamkushwaha1576&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=shivamkushwaha1576&theme=algolia&no-frame=true&margin-w=8&row=1" alt="GitHub profile trophies" />
 </a></div>🗓️ Contribution Timeline
 <div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkushwaha1576&bg_color=0D1117&color=38BDF8&line=14B8A6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution and commit activity graph" />
 <img src="https://raw.githubusercontent.com/shivamkushwaha1576/shivamkushwaha1576/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" /></div>🌐 Find Me Around the Web
